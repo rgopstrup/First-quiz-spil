@@ -1,0 +1,22 @@
+-- Spørgsmål. Ret eller tilføj rækker i tabellen 'questions'.
+insert into public.questions (question, options, correct_index) values
+  ('Hvad er hovedstaden i Australien?', array['Sydney', 'Canberra', 'Melbourne', 'Perth'], 1),
+  ('Hvor mange sider har en sekskant?', array['5', '7', '6', '8'], 2),
+  ('Hvilken planet er tættest på Solen?', array['Merkur', 'Venus', 'Mars', 'Jorden'], 0),
+  ('Hvem skrev eventyret ''Den grimme ælling''?', array['Brødrene Grimm', 'Karen Blixen', 'Søren Kierkegaard', 'H.C. Andersen'], 3),
+  ('Hvad er det kemiske symbol for guld?', array['Ag', 'Au', 'Gd', 'Go'], 1),
+  ('Hvilket år faldt Berlinmuren?', array['1985', '1991', '1989', '1993'], 2),
+  ('Hvad er 12 × 12?', array['144', '124', '132', '154'], 0),
+  ('Hvilket hav ligger mellem Europa og Amerika?', array['Stillehavet', 'Det Indiske Ocean', 'Ishavet', 'Atlanterhavet'], 3),
+  ('Hvad hedder Danmarks næststørste by?', array['Odense', 'Aarhus', 'Aalborg', 'Esbjerg'], 1),
+  ('Hvilken gas optager planter ved fotosyntese?', array['Ilt', 'Kvælstof', 'Kuldioxid', 'Brint'], 2),
+  ('Hvor mange spillere har et fodboldhold på banen?', array['11', '10', '9', '12'], 0),
+  ('Hvilket land er formet som en støvle?', array['Spanien', 'Grækenland', 'Portugal', 'Italien'], 3),
+  ('Hvad er verdens største dyr?', array['Afrikansk elefant', 'Blåhval', 'Giraf', 'Hvalhaj'], 1),
+  ('Hvor mange minutter er der på et døgn?', array['1240', '1600', '1440', '3600'], 2),
+  ('Hvem malede Mona Lisa?', array['Leonardo da Vinci', 'Michelangelo', 'Vincent van Gogh', 'Pablo Picasso'], 0),
+  ('Ved hvilken temperatur koger vand ved normalt tryk?', array['90 °C', '80 °C', '120 °C', '100 °C'], 3),
+  ('Hvilket organ pumper blodet rundt i kroppen?', array['Leveren', 'Hjertet', 'Lungerne', 'Nyrerne'], 1),
+  ('Hvad er valutaen i Japan?', array['Yuan', 'Won', 'Yen', 'Baht'], 2),
+  ('Hvilken farve får man ved at blande blå og gul?', array['Grøn', 'Lilla', 'Orange', 'Brun'], 0),
+  ('Hvad er den længste side i en retvinklet trekant?', array['Kateten', 'Medianen', 'Højden', 'Hypotenusen'], 3);
